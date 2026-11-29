@@ -1,0 +1,15 @@
+# Dataset (too large for GitHub, download from the official ToN-IoT page)
+*.csv
+data/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
